@@ -5,7 +5,7 @@ target/
 *.war
 *.ear
 
-# Gradle (if present)
+
 build/
 .gradle/
 
